@@ -1,0 +1,80 @@
+﻿/* Body and background styling linking the pic to all pages */
+body {
+    background-image: url('https://wallpapercave.com/wp/wp7734882.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidebar CSS styling */
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #f1f1f1;
+    padding: 5px;
+    float: left;
+}
+
+    .sidebar h1 {
+        color: blue;
+        margin-top: 0;
+    }
+
+    .sidebar .bordered-list {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
+
+        .sidebar .bordered-list li {
+            border-bottom: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+            background-color: darkred;
+        }
+
+            .sidebar .bordered-list li:last-child {
+                border-bottom: none;
+            }
+
+            .sidebar .bordered-list li a {
+                text-decoration: none;
+                color: #666;
+                display: block;
+            }
+
+                .sidebar .bordered-list li a:hover {
+                    background-color: #ddd;
+                }
+
+            .sidebar .bordered-list li::before {
+                content: "\25A0";
+                color: #666;
+                display: inline-block;
+                width: 1em;
+                margin-left: -1em;
+            }
+
+.content {
+    padding: 10px;
+    margin-left: 200px;
+}
+
+/* Header styling part of CSS */
+header {
+    background-color: aliceblue;
+    border-bottom: solid 1px black;
+    padding: 10px;
+    margin: 0;
+}
+
+/* Footer CSS stylings */
+footer {
+    background-color: aliceblue;
+    border-top: solid 1px black;
+    padding: 10px;
+    margin: 0;
+    clear: both;
+}

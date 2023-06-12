@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/Stylesheet.css"/>
+</head>
+
+<body>
+    <h1 style="color:orangered"><style="font-size">Welcome to the Home Page</h1>
+    <div class="sidebar">
+        <ul class="bordered-list">
+            
+
+            <li>
+                @Html.ActionLink("Home", "Index", "Home")
+            </li>
+            
+            <li>
+                @Html.ActionLink("Show the song!", "SongForm", "Home")
+            </li>
+
+            
+            <li>
+                @Html.ActionLink("Students", "CreateStudent", "Home")
+            </li>
+        </ul>
+    </div>
+
+    <div class="content">
+        @RenderBody()
+    </div>
+
+<footer>
+    <ol style="color: yellow;">
+        <li>Create a folder within the "Views" folder to organize your views.</li>
+        <li>Inside the newly created folder, add another folder called "Shared".</li>
+        <li>Right-click on the "Shared" folder and select "Add" -> "New Item".</li>
+        <li>In the "Add New Item" dialog, search for "Razor Layout" and select it.</li>
+        <li>Give the new layout file a name, such as `_Layout.cshtml`, and click "Add".</li>
+        <li>The `_Layout.cshtml` file will be created in the "Shared" folder and can be customized to define the common structure and design elements shared across multiple pages.</li>
+        <div>
+                <p style="color: orangered;">The `_Layout.cshtml` file serves as the master layout for your ASP.NET MVC or Razor Pages application, providing a consistent look and feel. It helps separate layout concerns from content, promoting code reusability and maintainability.
+                             To create the CSS style sheet class, first one must create a root directory folder called "wwwroot" and then add the CSS in its sub-category.
+    </p>
+        </div>
+    </ol>
+
+
+
+   
+</footer>
+
+
+</body>
+</html>

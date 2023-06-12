@@ -1,0 +1,30 @@
+﻿@model Lab3.Models.Student
+
+@{
+    ViewData["Title"] = "DisplayStudent";
+}
+
+<h1>Display Student</h1>
+
+<table>
+    <tr>
+        <th>First Name</th>
+        <td>@Model.FirstName</td>
+    </tr>
+    <tr>
+        <th>Last Name</th>
+        <td>@Model.LastName</td>
+    </tr>
+    <tr>
+        <th>Student ID</th>
+        <td>@Model.StudentId</td>
+    </tr>
+    <tr>
+        <th>Email Address</th>
+        <td>@Model.EmailAddress</td>
+    </tr>
+    <tr>
+        <th>Description of Student</th>
+        <td>@Model.Description</td>
+    </tr>
+</table>
