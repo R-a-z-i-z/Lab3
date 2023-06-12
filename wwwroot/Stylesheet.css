@@ -8,11 +8,11 @@ body {
     padding: 0;
 }
 
-/* Sidebar CSS styling */
+/* Sidebar styling sectoin  */
 .sidebar {
     width: 200px;
     height: 100vh;
-    background-color: #f1f1f1;
+    background-color: black; 
     padding: 5px;
     float: left;
 }
@@ -57,12 +57,13 @@ body {
                 margin-left: -1em;
             }
 
+/* Content styling */
 .content {
     padding: 10px;
     margin-left: 200px;
 }
 
-/* Header styling part of CSS */
+/* Header styling */
 header {
     background-color: aliceblue;
     border-bottom: solid 1px black;
@@ -72,7 +73,7 @@ header {
 
 /* Footer CSS stylings */
 footer {
-    background-color: aliceblue;
+    background-color: black; /* Updated to black */
     border-top: solid 1px black;
     padding: 10px;
     margin: 0;

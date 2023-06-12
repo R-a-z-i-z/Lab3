@@ -3,7 +3,7 @@
     int? numberOfMonkeys = ViewBag.NumberOfMonkeys as int?;
 }
 
-<h2>Sing</h2>
+<h2 style="color: white; font-size: 1.4em;">Sing</h2>
 
 @if (numberOfMonkeys.HasValue && numberOfMonkeys > 0)
 {
@@ -28,21 +28,21 @@
 
         pluralForm = (i == 1) ? "monkey" : "monkeys";
 
-        <p>@i.ToString() little @pluralForm jumping on the bed<br></p>
+        <p style="color: white; font-size: 1.4em;">@i.ToString() little @pluralForm jumping on the bed<br></p>
 
         if (!isLastMonkey)
         {
-            <p>One fell off and bumped @possessivePronoun head<br>
+            <p style="color: white; font-size: 1.4em;">One fell off and bumped @possessivePronoun head<br>
             Mama called the doctor and the doctor said<br>
             "No more monkeys jumping on the bed!"</p><br>
         }
     }
 
     <form asp-action="SongForm">
-        <button type="submit">Play Again</button>
+        <button type="submit" style="color: white; font-size: 1.4em;">Play Again</button>
     </form>
 }
 else
 {
-    <p>No more monkeys jumping on the bed!</p>
+    <p style="color: white; font-size: 1.4em;">No more monkeys jumping on the bed!</p>
 }
